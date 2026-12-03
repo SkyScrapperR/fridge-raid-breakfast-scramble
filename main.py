@@ -3,12 +3,18 @@
 
 Writes one full 10-minute, high-protein breakfast recipe a student can
 cook from a basic fridge to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback:
-/output/entry.txt). Stdlib only, no network, fully deterministic.
+`/output/entry.txt`). Stdlib only, no network, fully deterministic.
 
-Why this recipe: eggs + Greek yogurt + cheese clear 30g protein from a
-basic fridge for about $2.10; one pan, steps in cooking order, amounts
-for every ingredient, and the bread toasts in the same pan so there is
-almost nothing to wash.
+Why this recipe beats a plain scramble: it needs ONE pan and a hob and
+nothing else -- the old version needed a microwave too, which many dorm
+rooms do not have. The spinach cooks in the pan, the beans add cheap
+protein and fibre, and the whole thing rolls into a burrito a student
+can eat walking to class -- portable beats a plate when the first
+lecture starts in ten minutes. Protein and cost are counted, not guessed:
+3 eggs 18g, cheddar 7g, beans 4g, tortilla 4g, spinach 2g = ~35g;
+eggs ~$0.75 + tortilla ~$0.30 + beans ~$0.25 + cheese ~$0.35 +
+spinach ~$0.20 + oil/spices ~$0.05 = ~$1.90. Steps take about 8 min
+in total, inside the 10-minute brief.
 """
 
 import os
@@ -16,20 +22,18 @@ import sys
 
 RECIPE = "\n".join(
     [
-        "One-Pan Fridge-Raid Scramble \u2014 10 min, ~32g protein, ~$2.10",
-        "Ingredients: 2 eggs, 1/2 cup Greek yogurt, 1 slice bread, "
-        "1/2 cup frozen spinach, 1/4 cup shredded cheese, 1 tbsp butter "
-        "or oil, salt, pepper, garlic powder, hot sauce.",
-        "1. Microwave spinach 1 min; squeeze dry.",
-        "2. Melt butter in a pan over medium heat.",
-        "3. Whisk eggs with salt, pepper and a pinch of garlic powder; "
-        "pour in and stir slowly until just set, about 2 min.",
-        "4. Fold in spinach and cheese; cook 30 sec more, until the "
-        "cheese melts.",
-        "5. Toast the bread in the same pan; spread yogurt on top like "
-        "butter, pile the eggs on it.",
-        "6. Hot sauce, eat standing up.",
-        "Protein ~32g: eggs 12g, yogurt 9g, cheese 7g, bread 4g.",
+        "One-Pan Breakfast Burrito \u2014 10 min, ~35g protein, ~$1.90",
+        "Ingredients: 1 large flour tortilla, 3 eggs, 1/4 cup canned black beans, "
+        "1/4 cup shredded cheddar, 1/2 cup frozen spinach, 1 tbsp oil, salt, "
+        "pepper, hot sauce.",
+        "1. Heat oil in a pan over medium heat; cook the spinach 2 min until dry.",
+        "2. Add the beans and mash lightly with a fork, 1 min.",
+        "3. Beat the eggs with salt and pepper; pour in and stir until just set, 2 min.",
+        "4. Sprinkle the cheese over the top; cover 30 sec until melted.",
+        "5. Spoon it all onto the tortilla, roll tight, and toast seam-side down "
+        "in the same pan 1 min.",
+        "6. Hot sauce. Eat it walking to class.",
+        "Protein ~35g: eggs 18g, cheese 7g, beans 4g, tortilla 4g, spinach 2g.",
     ]
 )
 
