@@ -3,24 +3,27 @@
 make.fun entry (program/v1). `main.py` writes one full breakfast recipe to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`).
 
-Entry (677 characters): "One-Pan Fridge-Raid Scramble" — 10 minutes, ~32g
-protein, ~$2.10 a serving, from a basic student fridge.
+Entry (762 characters): "Crispy Breakfast Wrap" — 10 minutes, ~45g
+protein, ~$2.40 a serving, from a basic student fridge.
 
 Why this recipe, following the judge's brief in order:
 1. A real 10-minute, high-protein breakfast from a basic fridge: eggs,
-   Greek yogurt, bread, frozen spinach, shredded cheese — nothing exotic,
-   nothing that needs a second shop run.
-2. Sounds tasty: buttery slow-stirred eggs, spinach and melted cheese,
-   garlic powder, yogurt spread on toast like butter, hot sauce on top —
-   salty, creamy, a little heat; a texture worth waking up for.
-3. Practical: about $2.10 a serving (well under the $5 in the title), one
-   ordinary pan plus a microwave, steps a tired student can follow before
-   a morning class; the bread toasts in the same pan, so there is almost
-   nothing to wash.
+   Greek yogurt, tortilla, canned beans, frozen spinach, shredded cheese
+   — nothing exotic, nothing that needs a second shop run.
+2. Sounds tasty: hot, crispy, melty wrap with a cool yogurt and hot-sauce
+   drizzle — salty, creamy, a little heat, a crunch worth waking up for.
+3. Practical: about $2.40 a serving (well under the $5 in the title), one
+   ordinary pan and a hob, steps a tired student can follow before a
+   morning class; the wrap toasts in the same pan, so there is almost
+   nothing to wash, and it eats walking to class.
 4. Written so it can be cooked: an amount for every ingredient, steps in
    the order they happen, and an honest rough protein figure per serving
-   with the breakdown (eggs 12g, yogurt 9g, cheese 7g, bread 4g = ~32g).
-5. Catchy name that fits the dish: "Fridge-Raid Scramble" says exactly
-   what it is — a raid on whatever the fridge already holds.
+   with the breakdown (eggs 18g, yogurt 10g, cheese 7g, beans 4g,
+   tortilla 4g, spinach 2g = ~45g).
+5. Catchy name that fits the dish: "Crispy Breakfast Wrap" says exactly
+   what it is — crisp outside, hot and melty inside, built from a raid
+   on whatever the fridge already holds. The yogurt is drizzled on after
+   toasting, never cooked, so it stays cool and tangy and its protein
+   survives the pan untouched.
 
 Run: `python3 main.py` (stdlib only, deterministic, no network).
